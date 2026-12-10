@@ -1,0 +1,85 @@
+name: Game feedback
+description: Report a bug or tell us what to improve in Snowboard Heroes (open test).
+title: "[Feedback] "
+labels: ["feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for testing Snowboard Heroes. Fill this in and we will read every report.
+        **Do not** include passwords, email addresses, or anything you do not want public.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of report is this?
+      options:
+        - Bug
+        - Crash or freeze
+        - Performance / battery / heat
+        - Difficulty or balance
+        - Visual or audio issue
+        - Suggestion / feature request
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you see, and what did you expect instead?
+      placeholder: "I was on stage 4, fired a weapon, and the rider passed through the railing..."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Number them if you can.
+      placeholder: |
+        1. Start stage 4
+        2. Pick up a red box
+        3. Fire at the leader
+        4. Frame rate drops for a second
+    validations:
+      required: false
+  - type: input
+    id: device
+    attributes:
+      label: Device and Android version
+      placeholder: "Pixel 7, Android 15 / Poco F3 (M2012K11AG), Android 14"
+    validations:
+      required: true
+  - type: input
+    id: app-version
+    attributes:
+      label: Game version
+      description: Shown on the Play Store page, or in the game's Settings.
+      placeholder: "1.0.0 (versionCode 1)"
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Where did it happen?
+      options:
+        - Main menu / garage / stages
+        - Story race
+        - Between races (ads, transitions)
+        - Settings / language
+        - Not sure
+    validations:
+      required: false
+  - type: textarea
+    id: media
+    attributes:
+      label: Screenshot or video
+      description: Drag an image or video here if you have one. Optional but very helpful.
+    validations:
+      required: false
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirm
+      options:
+        - label: I am running the current open test build.
+          required: false

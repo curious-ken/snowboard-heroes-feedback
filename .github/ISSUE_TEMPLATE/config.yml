@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Private question (email)
+    url: mailto:selmik2013@gmail.com
+    about: For anything you would rather not post publicly — privacy requests, purchase issues, account questions.
+  - name: Privacy policy
+    url: https://curious-ken.github.io/snowboard-heroes-legal/privacy/
+    about: How Snowboard Heroes handles your data.
